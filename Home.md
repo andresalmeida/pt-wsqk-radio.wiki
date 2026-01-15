@@ -2,9 +2,8 @@
 
 **Prueba Técnica - Software Development Consultant (CMS Drupal)**
 
-Elaborado por: Andrés Almeida Jara
-Fecha: Enero 2026  
-Empresa: Business IT
+- Elaborado por: Andrés Almeida Jara
+- Fecha: Enero 2026  
 
 ---
 
