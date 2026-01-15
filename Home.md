@@ -62,9 +62,6 @@ WSQK The Squawk es una aplicación web para una estación de radio ficticia ubic
 ### Solución de Problemas
 - [Troubleshooting](Troubleshooting.md) - Todos los problemas encontrados y sus soluciones
 
-### Recursos
-- [Referencias](Referencias.md) - Links útiles y documentación
-
 ---
 
 ## Quick Start
