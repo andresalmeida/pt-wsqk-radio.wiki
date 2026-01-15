@@ -285,7 +285,7 @@ src/
 
 **Puerto expuesto:** 3000 (host) → 3000 (container)
 
-<img width="1440" height="900" alt="Screenshot 2026-01-14 at 7 15 01 PM" src="https://github.com/user-attachments/assets/b7deaef8-c7c8-437f-9be9-a11cf341e67e" />
+<img width="1200" height="800" alt="Screenshot 2026-01-14 at 7 15 01 PM" src="https://github.com/user-attachments/assets/b7deaef8-c7c8-437f-9be9-a11cf341e67e" />
 
 ---
 
